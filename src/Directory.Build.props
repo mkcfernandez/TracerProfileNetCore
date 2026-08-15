@@ -1,0 +1,25 @@
+<Project>
+  <Import Project="..\Directory.Build.props" />
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)..\nupkgs\</PackageOutputPath>
+    <PackageTags>algoria;apm;tracing;observability;aspnetcore;efcore;httpclient;autofac</PackageTags>
+    <PackageReadmeFile>NUGET.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageProjectUrl>https://github.com/mkcfernandez/TracerProfileNetCore</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/mkcfernandez/TracerProfileNetCore</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)..\docs\NUGET.md" Pack="true" PackagePath="NUGET.md" Visible="false" />
+  </ItemGroup>
+</Project>

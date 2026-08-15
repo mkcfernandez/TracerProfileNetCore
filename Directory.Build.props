@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <LangVersion>latest</LangVersion>
+    <Authors>Algoria</Authors>
+    <Company>Algoria</Company>
+    <Product>Algoria Trace Profiler</Product>
+    <Copyright>Copyright © Algoria</Copyright>
+    <Version>1.0.1</Version>
+    <PackageVersion>1.0.1</PackageVersion>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

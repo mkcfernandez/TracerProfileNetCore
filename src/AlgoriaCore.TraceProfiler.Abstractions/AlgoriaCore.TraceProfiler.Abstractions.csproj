@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AlgoriaCore.TraceProfiler.Abstractions</RootNamespace>
+    <Description>Contratos, modelo y Options de Algoria Trace Profiler.</Description>
+  </PropertyGroup>
+
+</Project>

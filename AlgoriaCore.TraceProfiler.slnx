@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AlgoriaCore.TraceProfiler.Abstractions/AlgoriaCore.TraceProfiler.Abstractions.csproj" />
+    <Project Path="src/AlgoriaCore.TraceProfiler/AlgoriaCore.TraceProfiler.csproj" />
+    <Project Path="src/AlgoriaCore.TraceProfiler.AspNetCore/AlgoriaCore.TraceProfiler.AspNetCore.csproj" />
+    <Project Path="src/AlgoriaCore.TraceProfiler.Autofac/AlgoriaCore.TraceProfiler.Autofac.csproj" />
+    <Project Path="src/AlgoriaCore.TraceProfiler.EntityFramework/AlgoriaCore.TraceProfiler.EntityFramework.csproj" />
+    <Project Path="src/AlgoriaCore.TraceProfiler.Http/AlgoriaCore.TraceProfiler.Http.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/AlgoriaCore.TraceProfiler.Samples.WebApi/AlgoriaCore.TraceProfiler.Samples.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AlgoriaCore.TraceProfiler.Tests/AlgoriaCore.TraceProfiler.Tests.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/AlgoriaCore.TraceProfiler.Benchmarks/AlgoriaCore.TraceProfiler.Benchmarks.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AlgoriaCore.TraceProfiler.AspNetCore</RootNamespace>
+    <Description>Integración ASP.NET Core de Algoria Trace Profiler: middleware HTTP y API de consulta.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlgoriaCore.TraceProfiler\AlgoriaCore.TraceProfiler.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Dashboard\wwwroot\**\*">
+      <LogicalName>AlgoriaCore.TraceProfiler.AspNetCore.Dashboard.wwwroot.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+
+</Project>

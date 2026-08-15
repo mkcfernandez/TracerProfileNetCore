@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Algoria Trace Profiler</title>
+  <link rel="stylesheet" href="/algoria/ui/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">A</span>
+      <div>
+        <strong>Algoria Trace Profiler</strong>
+        <small>APM in-process</small>
+      </div>
+    </div>
+    <nav>
+      <button data-view="dashboard" class="active">Dashboard</button>
+      <button data-view="traces">Traces</button>
+      <button data-view="sql">SQL lento</button>
+    </nav>
+  </header>
+
+  <main id="view-dashboard" class="view">
+    <section class="toolbar">
+      <label>Desde <input type="datetime-local" id="metrics-from" /></label>
+      <label>Hasta <input type="datetime-local" id="metrics-to" /></label>
+      <button id="metrics-refresh" class="primary">Actualizar</button>
+    </section>
+    <section class="cards" id="metric-cards"></section>
+    <section class="grid-2">
+      <article class="panel">
+        <h2>Requests lentos</h2>
+        <div id="slow-requests"></div>
+      </article>
+      <article class="panel">
+        <h2>Dependencias externas</h2>
+        <div id="dependencies"></div>
+      </article>
+    </section>
+    <article class="panel">
+      <h2>SQL lento</h2>
+      <div id="slow-sql-preview"></div>
+    </article>
+  </main>
+
+  <main id="view-traces" class="view hidden">
+    <section class="toolbar">
+      <input id="q-trace" placeholder="TraceId" />
+      <input id="q-route" placeholder="Ruta" />
+      <select id="q-status">
+        <option value="">Status</option>
+        <option value="Ok">Ok</option>
+        <option value="Error">Error</option>
+        <option value="Unset">Unset</option>
+      </select>
+      <input id="q-exception" placeholder="Excepción" />
+      <input id="q-min" type="number" placeholder="Duración mín. ms" />
+      <input id="q-max" type="number" placeholder="Duración máx. ms" />
+      <input id="q-from" type="datetime-local" />
+      <input id="q-to" type="datetime-local" />
+      <button id="traces-search" class="primary">Buscar</button>
+    </section>
+    <article class="panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Timestamp</th>
+            <th>Método</th>
+            <th>Ruta</th>
+            <th>Duración</th>
+            <th>Status</th>
+            <th>TraceId</th>
+            <th>Error</th>
+          </tr>
+        </thead>
+        <tbody id="traces-body"></tbody>
+      </table>
+      <footer class="pager">
+        <button id="traces-prev">Anterior</button>
+        <span id="traces-page"></span>
+        <button id="traces-next">Siguiente</button>
+      </footer>
+    </article>
+  </main>
+
+  <main id="view-sql" class="view hidden">
+    <article class="panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Inicio</th>
+            <th>Query</th>
+            <th>DB</th>
+            <th>Duración</th>
+            <th>Slow</th>
+            <th>Trace</th>
+          </tr>
+        </thead>
+        <tbody id="sql-body"></tbody>
+      </table>
+      <footer class="pager">
+        <button id="sql-prev">Anterior</button>
+        <span id="sql-page"></span>
+        <button id="sql-next">Siguiente</button>
+      </footer>
+    </article>
+  </main>
+
+  <main id="view-detail" class="view hidden">
+    <section class="toolbar">
+      <button id="back-traces">← Traces</button>
+      <strong id="detail-title"></strong>
+    </section>
+    <article class="panel">
+      <h2>Timeline</h2>
+      <div id="waterfall"></div>
+    </article>
+    <article class="panel">
+      <h2>Árbol de spans</h2>
+      <div id="span-tree"></div>
+    </article>
+    <div class="grid-2">
+      <article class="panel">
+        <h2>SQL</h2>
+        <div id="detail-sql"></div>
+      </article>
+      <article class="panel">
+        <h2>Errores</h2>
+        <div id="detail-errors"></div>
+      </article>
+    </div>
+    <article class="panel hidden" id="span-inspector">
+      <h2>Detalle del span</h2>
+      <pre id="span-json"></pre>
+    </article>
+  </main>
+
+  <script src="/algoria/ui/app.js"></script>
+</body>
+</html>

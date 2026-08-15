@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AlgoriaCore.TraceProfiler.Benchmarks</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler\AlgoriaCore.TraceProfiler.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.AspNetCore\AlgoriaCore.TraceProfiler.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.Autofac\AlgoriaCore.TraceProfiler.Autofac.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.EntityFramework\AlgoriaCore.TraceProfiler.EntityFramework.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.Http\AlgoriaCore.TraceProfiler.Http.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" Version="0.15.2" />
+    <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="8.0.19" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.19" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+  </ItemGroup>
+
+</Project>

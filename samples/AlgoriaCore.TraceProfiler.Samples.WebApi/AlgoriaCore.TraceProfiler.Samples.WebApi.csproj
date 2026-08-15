@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>AlgoriaCore.TraceProfiler.Samples.WebApi</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.AspNetCore\AlgoriaCore.TraceProfiler.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.Autofac\AlgoriaCore.TraceProfiler.Autofac.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.EntityFramework\AlgoriaCore.TraceProfiler.EntityFramework.csproj" />
+    <ProjectReference Include="..\..\src\AlgoriaCore.TraceProfiler.Http\AlgoriaCore.TraceProfiler.Http.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.19" />
+  </ItemGroup>
+
+</Project>

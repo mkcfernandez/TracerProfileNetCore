@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AlgoriaCore.TraceProfiler.EntityFramework</RootNamespace>
+    <Description>Instrumentación oficial de EF Core y SQL para Algoria Trace Profiler.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlgoriaCore.TraceProfiler\AlgoriaCore.TraceProfiler.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.19" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AlgoriaCore.TraceProfiler.Tests" />
+    <InternalsVisibleTo Include="AlgoriaCore.TraceProfiler.Benchmarks" />
+  </ItemGroup>
+
+</Project>

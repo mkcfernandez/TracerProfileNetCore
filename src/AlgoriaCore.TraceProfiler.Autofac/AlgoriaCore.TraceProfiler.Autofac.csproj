@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AlgoriaCore.TraceProfiler.Autofac</RootNamespace>
+    <Description>Interceptores Autofac para Managers, Services y Repositories.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlgoriaCore.TraceProfiler\AlgoriaCore.TraceProfiler.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Autofac" Version="8.4.0" />
+    <PackageReference Include="Autofac.Extras.DynamicProxy" Version="7.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AlgoriaCore.TraceProfiler.Tests" />
+  </ItemGroup>
+
+</Project>
